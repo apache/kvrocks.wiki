@@ -4,4 +4,6 @@ Kvrocks provides two way to implement cluster.
 You can deploy multiple replication group, and use a proxy to route requests, like twemproxy solution.
 
 # Redis cluster mode
-On the road, maybe half of May...
+Please see
+https://github.com/KvrocksLabs/kvrocks/issues/219
+https://github.com/KvrocksLabs/kvrocks/pull/302
