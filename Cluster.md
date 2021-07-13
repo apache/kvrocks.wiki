@@ -5,5 +5,7 @@ You can deploy multiple replication group, and use a proxy to route requests, li
 
 # Redis cluster mode
 Please see
+
 https://github.com/KvrocksLabs/kvrocks/issues/219
+
 https://github.com/KvrocksLabs/kvrocks/pull/302
