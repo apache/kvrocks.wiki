@@ -1,1 +1,2 @@
-Copyright Kvrocks contributors, all rights reserved.
+Copyright Kvrocks contributors
+All rights reserved.
