@@ -9,4 +9,4 @@ The links below provide access to the kvrocks user documents.
 # Developer Documentation
 The links below provide access to the kvrocks developer documents.
 
-Kvrocks Design Documents
+* Kvrocks Design Documents
