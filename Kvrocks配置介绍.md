@@ -34,6 +34,6 @@ Kvrocks 支持很多配置项，其中大部分是 Rocksdb 的配置，这里主
 | supervised                           | no                   |                                                              | X            |
 | compaction-checker-range             | ""                   | compaction-checker 工作时间段                                | √            |
 | compact-cron                         | ""                   | 定时compact规则                                              |              |
-| bgsave-cron                          | ""                   | 定时备份规则生成器 https://www.matools.com/cron/             | √            |
+| bgsave-cron                          | ""                   | 定时备份规则            | √            |
 | rename-command                       | ""                   | 命令重命名                                                   | √            |
 | auto-resize-block-and-sst            | yes                  | 若启用，动态调整 rocksdb.target_file_size_base 和 rocksdb.write_buffer_size | √            |
