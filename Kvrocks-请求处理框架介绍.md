@@ -1,8 +1,8 @@
 ## 一、综述
-kvrocks 的网络请求处理框架与 redis 的类似，同样都采用 reactor 模式设计，不同之处在于并发访问的实现。redis 自身封装了多种 I/O 多路复用技术来实现不同平台上的并发访问，而 kvrocks 使用 libevent 库实现。Redis 是单线程实现并发访问，而 kvrocks 是多线程实现，kvrocks 支持同时启动多个 worker，每个 worker 是一个线程，每个 worker 独立使用 libevent 处理网络事件。
+Kvrocks 的网络请求处理框架与 redis 的类似，同样都采用 reactor 模式设计，不同之处在于并发访问的实现。redis 自身封装了多种 I/O 多路复用技术来实现不同平台上的并发访问，而 kvrocks 使用 libevent 库实现。Redis 是单线程实现并发访问，而 kvrocks 是多线程实现，kvrocks 支持同时启动多个 worker，每个 worker 是一个线程，每个 worker 独立使用 libevent 处理网络事件。
 
 ## 二、Kvrocks 网络请求处理框架
-kvrocks 的网络请求处理框架如下图所示，主要可以分为两个层次：网络事件处理层、请求执行层。
+Kvrocks 的网络请求处理框架如下图所示，主要可以分为两个层次：网络事件处理层、请求执行层。
 ![kvrocks请求处理框架](https://raw.githubusercontent.com/wiki/KvrocksLabs/kvrocks/images/kvrocks_request_framework.png)
 
 ### 2.1 网络事件处理层
@@ -21,14 +21,14 @@ Kvrocks 创建多个 worker 线程来处理网络请求，默认为 8 个 worker
 
 ### 3.1 Memcached
 
-memcached 网络处理模型如下图所示，memcached 是多线程模型，分主线程、worker 线程池子，由主线程监听外部连接请求，当 accept 请求后，就交给某一个 worker 线程进行后续连接的事件处理。worker 线程与主线程之间交互通过 pipe 实现，即 worker 线程同时处理与主线程之间的 pipe 上的事件处理，也处理 worker 自身负责的连接的网络事件处理。
+Memcached 网络处理模型如下图所示，memcached 是多线程模型，分主线程、worker 线程池子，由主线程监听外部连接请求，当 accept 请求后，就交给某一个 worker 线程进行后续连接的事件处理。worker 线程与主线程之间交互通过 pipe 实现，即 worker 线程同时处理与主线程之间的 pipe 上的事件处理，也处理 worker 自身负责的连接的网络事件处理。
 
 ![memcached网络处理模型](https://raw.githubusercontent.com/wiki/KvrocksLabs/kvrocks/images/memcahced_request_framework.png)
 
 
 ### 3.2 Tendis
 
-tendis 网络处理模型如下图所示，与 memcached 类似，都拆分出监听线程负责监听外部连接请求，以及工作线程池进行连接事件处理。不同之处在于将网络 I/O 与事件处理进行了进一步拆分，分为网络 I/O 线程池与 worker 线程池，分别处理网络 I/O 与实际的请求处理。两个线程池之间通过工作队列与 Response 队列进行通信。
+Tendis 网络处理模型如下图所示，与 memcached 类似，都拆分出监听线程负责监听外部连接请求，以及工作线程池进行连接事件处理。不同之处在于将网络 I/O 与事件处理进行了进一步拆分，分为网络 I/O 线程池与 worker 线程池，分别处理网络 I/O 与实际的请求处理。两个线程池之间通过工作队列与 Response 队列进行通信。
 ![tendis网络处理模型](https://raw.githubusercontent.com/wiki/KvrocksLabs/kvrocks/images/tendis_request_framework.png)
 
 ### 3.3 Kvrocks
