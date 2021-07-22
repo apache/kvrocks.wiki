@@ -1,5 +1,5 @@
 ## 一、综述
-Kvrocks 的网络请求处理框架与 redis 的类似，同样都采用 reactor 模式设计，不同之处在于并发访问的实现。redis 自身封装了多种 I/O 多路复用技术来实现不同平台上的并发访问，而 kvrocks 使用 libevent 库实现。Redis 是单线程实现并发访问，而 kvrocks 是多线程实现，kvrocks 支持同时启动多个 worker，每个 worker 是一个线程，每个 worker 独立使用 libevent 处理网络事件。
+Kvrocks 的网络请求处理框架与 redis 的类似，同样都采用 reactor 模式设计，不同之处在于并发访问的实现。Redis 自身封装了多种 I/O 多路复用技术来实现不同平台上的并发访问，而 kvrocks 使用 libevent 库实现。Redis 是单线程实现并发访问，而 kvrocks 是多线程实现，kvrocks 支持同时启动多个 worker，每个 worker 是一个线程，每个 worker 独立使用 libevent 处理网络事件。
 
 ## 二、Kvrocks 网络请求处理框架
 Kvrocks 的网络请求处理框架如下图所示，主要可以分为两个层次：网络事件处理层、请求执行层。
