@@ -6,7 +6,7 @@ Kvrocks 支持很多配置项，其中大部分是 Rocksdb 的配置，这里主
 | port                                 | 6666                 | 监听端口                                                | X            |
 | timeout                              | 0                    | 客户端空闲超时时间, 0 表示不超时                            | √            |
 | workers                              | 8                    | 工作线程数量（工作线程：用于处理读写请求的线程）             | X            |
-| daemonize                            | no                   |                                                              | X            |
+| daemonize                            | no                   | 后台运行                                                      | X            |
 | maxclients                           | 10240                | 最大连接数, 当连接数达到该阈值时，Kvrocks 会拒绝新的建连请求 | √            |
 | requirepass                          | ""                   | 密码                                                         | √            |
 | masterauth                           | ""                   | 主从同步鉴权密码, 如果主节点设置了该配置项，从节点必须进行相同设置，否则主节点会拒绝从节点的同步请求 | √            |
