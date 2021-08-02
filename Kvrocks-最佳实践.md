@@ -2,7 +2,7 @@
 推荐使用 2.0 以上的最新版本，新版本在部署和运维上更方便。
 
 ### 2 数据兼容性
-在集群模式下为了数据迁移高效，我们将 key 对应的 slot id 编码到 key 中从而是相同 slot 的 key 存放在一起，有利于特地 slot 的 key 进行迭代。而在单机模式下，为了兼容之前已发布的版本，并未将 slot id 编码到 key 中，这也就导致了集群模式和单机模式的底层数据格式是不兼容的，所以，如果要进行模式切换，需要进行数据迁移。也就是说，集群的开关一旦开启就不能关闭，反之亦然。
+在集群模式下为了数据迁移高效，我们将 key 对应的 slot id 编码到 key 中从而使相同 slot 的 key 存放在一起，有利于特定 slot 的 key 进行迭代。而在单机模式下，为了兼容之前已发布的版本，并未将 slot id 编码到 key 中，这也就导致了集群模式和单机模式的底层数据格式是不兼容的，所以，如果要进行模式切换，需要进行数据迁移。也就是说，集群的开关一旦开启就不能关闭，反之亦然。
 
 ### 3 线程数
 线程数量建议和 CPU 总线程数一致，当然如果是单机多实例的部署，每个 Kvrocks 实例的线程数量可以适当减少，但是为了保证 RocksDB 性能，预留线程数最好不要少于 4 个。
@@ -11,7 +11,7 @@
 由于 Kvrocks 底层使用的 RocksDB 存储引擎，对存储介质的要求是非常高的，推荐使用支持 NVMe 协议的 SSD，IO 性能较差的存储设备可能导致性能下降，吞吐降低，延迟增加等问题。
 
 ### 5 内存使用
-Kvrocks 的内存使用主要来自 RorocksDB 的内存使用，主要包括以下几块：
+Kvrocks 的内存使用主要来自 RocksDB 的内存使用，主要包括以下几块：
 - Memtables：对应于 Kvrocks 的配置为 rocksdb.write_buffer_size (单个 memtable 大小)，rocksdb.max_write_buffer_number (memtable 的个数)
 - Block cache：数据块的缓存大小，对应于 Kvrocks 的配置为 rocksdb.metadata_block_cache_size (metakey 的缓存)，rocksdb.subkey_block_cache_size (subkey 的缓存)
 - Block cache Indexes and bloom filters：数据块中索引和布隆过滤器的大小，在 Kvrocks 中，默认该部分内存占用计入到 Block cache 的大小
