@@ -1,9 +1,13 @@
 ## Documentation
 * Overview
+  * [Support Commands](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/support-commands.md)
 * Server Installation
 * Tutorials
 * User Guide
   * [Info Section Explanation](https://github.com/KvrocksLabs/kvrocks/wiki/Info-Section-Explanation)
+* Design
+  * [Data Structure Design On RocksDB](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/metadata-design.md)
+  * [Replication Design](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/replication-design.md)
 * Operations
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
 * Cluster
