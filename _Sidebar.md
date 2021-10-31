@@ -6,7 +6,8 @@
   * [Info Section Explanation](https://github.com/KvrocksLabs/kvrocks/wiki/Info-Section-Explanation)
 * Operations
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
-
+* Cluster
+* Performance & Troubleshooting
 ## 中文文档
 
 * [最佳实践](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
