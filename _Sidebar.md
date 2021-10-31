@@ -12,3 +12,10 @@
 * [最佳实践](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
 * [请求处理框架介绍](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E8%AF%B7%E6%B1%82%E5%A4%84%E7%90%86%E6%A1%86%E6%9E%B6%E4%BB%8B%E7%BB%8D)
 * [配置介绍](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E9%85%8D%E7%BD%AE%E4%BB%8B%E7%BB%8D)
+
+## 文章
+
+* [节约 60%-80% 成本，携程 kvrocks (Redis On SSD) 实践](https://zhuanlan.zhihu.com/p/148382814)
+* [Kvrocks: 一款开源的企业级磁盘KV存储服务](https://mp.weixin.qq.com/s/6wKydNtcAHNqTV0vdRojhQ)
+* [干货 | 携程持久化KV存储实践](https://mp.weixin.qq.com/s/xtkr03IERwHXo1TGlF02wg)
+* [如何基于磁盘 KV 实现 Bitmap](https://mp.weixin.qq.com/s/tXgNSfdEHKCmATKZ_wCASA)
