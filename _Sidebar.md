@@ -1,7 +1,7 @@
 ## Documentation
 * Overview
   * [Support Commands](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/support-commands.md)
-* Server Installation
+* [Server Installation](https://github.com/KvrocksLabs/kvrocks/wiki/Server-Installation)
 * Tutorials
 * User Guide
   * [Info Section Explanation](https://github.com/KvrocksLabs/kvrocks/wiki/Info-Section-Explanation)
