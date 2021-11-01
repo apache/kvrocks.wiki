@@ -10,7 +10,7 @@
   * [Replication Design](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/replication-design.md)
 * Operations
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
-* Cluster
+* [Cluster](https://github.com/KvrocksLabs/kvrocks/wiki/Cluster)
 * Performance & Troubleshooting
 ## 中文文档
 
