@@ -12,6 +12,11 @@
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
 * [Cluster](https://github.com/KvrocksLabs/kvrocks/wiki/Cluster)
 * Performance & Troubleshooting
+
+## Blog
+* [How to implement bitmap on rocksdb](https://kvrocks.medium.com/how-to-implement-the-bitmap-on-rocksdb-e84435f72195)
+* [Kvrocks: An Open-Source Distributed Disk Key-Value Storage With Redis Protocol](https://kvrocks.medium.com/distributed-disk-key-value-storage-kvrocks-7bc5101c8585)
+
 ## 中文文档
 
 * [最佳实践](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E6%9C%80%E4%BD%B3%E5%AE%9E%E8%B7%B5)
