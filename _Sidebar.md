@@ -5,6 +5,7 @@
 * Tutorials
 * User Guide
   * [Info Section Explanation](https://github.com/KvrocksLabs/kvrocks/wiki/Info-Section-Explanation)
+  * [Namespace](https://github.com/KvrocksLabs/kvrocks/wiki/Namespace)
 * Design
   * [Data Structure Design On RocksDB](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/metadata-design.md)
   * [Replication Design](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/replication-design.md)
