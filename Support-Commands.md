@@ -105,7 +105,7 @@
 | zremrangebyrank  | √                |             |
 | zremrangebyscore | √                |             |
 | zrevrange        | √                |             |
-| zrevrangebylex   | X                |             |
+| zrevrangebylex   | √                |             |
 | zrevrangebyscore | √                |             |
 | zscan            | √                |             |
 | zscore           | √                |             |
