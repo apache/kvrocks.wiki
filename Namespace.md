@@ -32,6 +32,43 @@ user as administrator.
 Be careful that you MUST use the `config rewrite` command to persist
 the new namespaces into the config file.
 
+## Switch Namespace
+
+Firstly, we use the namespace command to create namespace `ns1` and `ns2` with the corresponding tokens `token1` and `token2`.
+
+```shell
+127.0.0.1:6666> namespace add ns1 token1 
+127.0.0.1:6666> namespace add ns2 token2
+```
+
+Then we can use `token1` and `token2`, operate data between namespaces would NOT affect each other like below:
+
+```shell
+
+# Use token1 to switch to ns1
+127.0.0.1:6666> auth token1
+OK
+127.0.0.1:6666> set key 100
+OK
+127.0.0.1:6666> get key
+"100"
+
+# Use token2 to switch to ns2
+127.0.0.1:6666> auth token2
+OK
+127.0.0.1:6666> set key 200
+OK
+127.0.0.1:6666> get key
+"200"
+
+# Use token1 to switch to ns1 again, the value is still 100
+127.0.0.1:6666> auth token1
+OK
+127.0.0.1:6666> get key
+"100"
+
+```
+
 ## How Kvrocks implement the namespace
 
 Kvrocks simply prepend the namespace prefix to the user key and remove it before retrieving.
