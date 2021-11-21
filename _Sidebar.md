@@ -9,6 +9,8 @@
 * Design
   * [Data Structure Design On RocksDB](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/metadata-design.md)
   * [Replication Design](https://github.com/KvrocksLabs/kvrocks/blob/unstable/docs/replication-design.md)
+* Tools
+  * [Kvrocks Exporter](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-Exporter)
 * Operations
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
 * [Cluster](https://github.com/KvrocksLabs/kvrocks/wiki/Cluster)
