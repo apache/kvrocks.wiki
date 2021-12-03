@@ -17,8 +17,8 @@
 | setnx       | √                |                      |
 | setrange    | √                |                      |
 | strlen      | √                |                      |
-| cas         | √                |   see #415           |
-| cad         | √                |   see #415           |
+| cas         | √                | see https://github.com/KvrocksLabs/kvrocks/pull/415           |
+| cad         | √                | see https://github.com/KvrocksLabs/kvrocks/pull/415           |
 
 ## Hash Commands
 
