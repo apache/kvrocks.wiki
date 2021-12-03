@@ -17,6 +17,8 @@
 | setnx       | √                |                      |
 | setrange    | √                |                      |
 | strlen      | √                |                      |
+| cas         | √                |   see #415           |
+| cad         | √                |   see #415           |
 
 ## Hash Commands
 
