@@ -1,6 +1,6 @@
 ## Documentation
-* Overview
-  * [Support Commands](https://github.com/KvrocksLabs/kvrocks/wiki/Support-Commands)
+* [Overview](https://github.com/KvrocksLabs/kvrocks/wiki/Overview)
+* [Support Commands](https://github.com/KvrocksLabs/kvrocks/wiki/Support-Commands)
 * [Server Installation](https://github.com/KvrocksLabs/kvrocks/wiki/Server-Installation)
 * Tutorials
 * User Guide
