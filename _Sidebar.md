@@ -27,7 +27,7 @@
 * [配置介绍](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E9%85%8D%E7%BD%AE%E4%BB%8B%E7%BB%8D)
 
 ## 文章
-
+* [Kvrocks 在 RocksDB 上的优化实践](https://mp.weixin.qq.com/s/4OEw1LoGVUpN_QJPevkGkg)
 * [节约 60%-80% 成本，携程 kvrocks (Redis On SSD) 实践](https://zhuanlan.zhihu.com/p/148382814)
 * [Kvrocks: 一款开源的企业级磁盘KV存储服务](https://mp.weixin.qq.com/s/6wKydNtcAHNqTV0vdRojhQ)
 * [干货 | 携程持久化KV存储实践](https://mp.weixin.qq.com/s/xtkr03IERwHXo1TGlF02wg)
