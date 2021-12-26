@@ -15,6 +15,7 @@
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
 * [Cluster](https://github.com/KvrocksLabs/kvrocks/wiki/Cluster)
 * Performance & Troubleshooting
+  * [How we use RocksDB in Kvrocks](https://github.com/KvrocksLabs/kvrocks/wiki/How-we-use-RocksDB-in-Kvrocks)
 
 ## Blog
 * [How to implement bitmap on rocksdb](https://kvrocks.medium.com/how-to-implement-the-bitmap-on-rocksdb-e84435f72195)
