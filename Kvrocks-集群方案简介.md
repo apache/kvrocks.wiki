@@ -54,9 +54,9 @@ Kvrocks 集群拓扑结构的设置通过简单的几个命令即可完成配置
 
 Kvrocks 还提供了 CLUSTERX VERSION 命令，查看当前节点集群拓扑结构的版本号，用于对集群拓扑的正确性检查，如果管控节点发现集群拓扑的 version 较小或者 version 出错，管控节点应更新该节点保存的集群拓扑。
 
-一个完善的 Kvrocks 集群方案，需要依赖管控节点提供集群节点的元数据管理，故障检测和故障切换等功能，Kvrocks 团队的同学正在开发一款 Kvrocks 的管控服务 Contorller，方便大家进行集群的管理和运维。
+一个完善的 Kvrocks 集群方案，需要依赖管控节点提供集群节点的元数据管理，故障检测和故障切换等功能，Kvrocks 团队的同学正在开发一款 Kvrocks 的管控服务 Contoller，方便大家进行集群的管理和运维。
 
-_*注: Contorller 进展不及预期，大家见谅，也欢迎感兴趣的同学共建_
+_*注: Contoller 进展不及预期，大家见谅，也欢迎感兴趣的同学共建_
 
 ### 2.3 客户端访问
 
@@ -68,7 +68,7 @@ _*注: Contorller 进展不及预期，大家见谅，也欢迎感兴趣的同�
 
 ### 2.4 部署和运维
 
-当前 Kvrocks 管控服务 Contorller 仍在开发中，尚不能使用，需要大家自行实现对 Kvrocks 集群的管理。部署和管理一个集群的步骤可以如下：
+当前 Kvrocks 管控服务 Contoller 仍在开发中，尚不能使用，需要大家自行实现对 Kvrocks 集群的管理。部署和管理一个集群的步骤可以如下：
 
 1. 部署多个独立的 Kvrocks 实例，用以组建 Kvrocks 集群
 2. 设计该 Kvrocks 集群的拓扑结构，产生如 2.1 中描述的集群拓扑结构
@@ -115,4 +115,4 @@ CLUSTERX SETSLOT `$slot` NODE `$node_id` `$new_version`
 
 Kvrocks 实现了一种兼容 Redis Cluster 客户端的中心化集群管理方案，既能让  Redis Cluster 客户端可以直接访问集群节点从而避免额外的代理开销，又能通过中心化的方式让集群管理更简单更轻量。Kvrocks Cluster 的集群拓扑管理、集群访问、在线扩缩容等基本功能已完成，我们也会持续对 Redis Cluster 的拓扑变更、可观测性和可运维性等方面进行优化，为大家提供更好的 Kvrocks 集群方案。
 
-Kvrocks 社区计划为 Kvrocks Cluster 提供一个管控服务 [Kvrocks Contorller](https://github.com/KvrocksLabs/kvrocks_controller/tree/develop "Kvrocks Contorller repo")，从而更好地管理 Kvrocks 集群，该项目仍在开发中，也欢迎感兴趣的同学参与。
+Kvrocks 社区计划为 Kvrocks Cluster 提供一个管控服务 [Kvrocks Contoller](https://github.com/KvrocksLabs/kvrocks_controller/tree/develop "Kvrocks Contoller repo")，从而更好地管理 Kvrocks 集群，该项目仍在开发中，也欢迎感兴趣的同学参与。
