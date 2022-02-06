@@ -24,7 +24,7 @@ CLUSTERX SETNODES `$ALL_NODES_INFO` `$VERSION` `FORCE`
     - `$ip` `$port`：节点的 ip 和监听端口
     - `$role`: 节点的角色，master 或者 slave
     - `$master_node_id`:  如果节点的角色是从库，则该值为主库的 node id，若为主库，则该值为 `-`
-    - `$slot_range`: 该节点负责的 slot，支持访问和单个值，比如 0-100 200 205 这种格式，表明该节点负责0-100 以及第 200 和 205 的 slot。
+    - `$slot_range`: 该节点负责的 slot，支持范围和单个值，比如 0-100 200 205 这种格式，表明该节点负责0-100 以及第 200 和 205 的 slot。
 
 - `$VERSION`: 新拓扑结构的版本号，为了避免拓扑被无序的错误修改，只有当新的拓扑结构版本号大于当前拓扑结构的版本号时才能更新集群拓扑结构。
 
@@ -41,7 +41,7 @@ CLUSTERX SETNODES
 
 > 该命令设置的集群拓扑中包含了两个节点，其中 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 节点为主库，ip:port 为 127.0.0.1:30002，负责的 slot 为 5461-10922 以及 16380 和 16383。07c37dfeb235213a872192d90877d0cd55635b91 是从库，主库id为 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1，即第一个节点。拓扑结构 version 为 1，且不强制更新拓扑(没有 force flag)。
 
-Kvrocks 执行 CLUSTERX SETNODES 命令设置拓扑结构，尽管可以通过比较节点的 ip:port 和自身监听的 ip:port 就可以确定自身节点 node id，然后知道自己的信息（node id，角色，负责的slot）。但我们可能将 ip 绑定为 0.0.0.0，导致无法识别自身节点，所以 Kvrocks 提供了 [CLUSTERX SETNODEID](https://github.com/KvrocksLabs/kvrocks/pull/302 "CLUSTERX SETNODEID command") 的命令来设置当前节点的 node id，让该节点能够明确地获得其拓扑信息。
+Kvrocks 执行 CLUSTERX SETNODES 命令设置拓扑结构，尽管可以通过比较节点的 ip:port 和自身监听的 ip:port 就可以确定自身节点 node id，然后知道自己的信息（node id，角色，负责的slot）。但我们可能将 ip 绑定为 0.0.0.0 而导致无法识别自身节点，所以 Kvrocks 提供了 [CLUSTERX SETNODEID](https://github.com/KvrocksLabs/kvrocks/pull/302 "CLUSTERX SETNODEID command") 的命令来设置当前节点的 node id，让该节点能够明确地获得其拓扑信息。
 
 **命令格式**
 
@@ -54,7 +54,7 @@ Kvrocks 集群拓扑结构的设置通过简单的几个命令即可完成配置
 
 Kvrocks 还提供了 CLUSTERX VERSION 命令，查看当前节点集群拓扑结构的版本号，用于对集群拓扑的正确性检查，如果管控节点发现集群拓扑的 version 较小或者 version 出错，管控节点应更新该节点保存的集群拓扑。
 
-一个完善的 Kvrocks 集群方案，需要依赖管控节点提供集群节点的元数据管理，故障检测和故障切换等功能，Kvrocks 团队的同学正在开发一款 Kvrocks 的管控服务 Contoller，方便大家进行集群的管理和运维。
+一个完善的 Kvrocks 集群方案，需要依赖管控节点提供集群节点的元数据管理，故障检测和故障切换等功能，Kvrocks 团队的同学正在开发一款 Kvrocks 的管控服务 Controller，方便大家进行集群的管理和运维。
 
 _*注: Contoller 进展不及预期，大家见谅，也欢迎感兴趣的同学共建_
 
@@ -115,4 +115,4 @@ CLUSTERX SETSLOT `$slot` NODE `$node_id` `$new_version`
 
 Kvrocks 实现了一种兼容 Redis Cluster 客户端的中心化集群管理方案，既能让  Redis Cluster 客户端可以直接访问集群节点从而避免额外的代理开销，又能通过中心化的方式让集群管理更简单更轻量。Kvrocks Cluster 的集群拓扑管理、集群访问、在线扩缩容等基本功能已完成，我们也会持续对 Redis Cluster 的拓扑变更、可观测性和可运维性等方面进行优化，为大家提供更好的 Kvrocks 集群方案。
 
-Kvrocks 社区计划为 Kvrocks Cluster 提供一个管控服务 [Kvrocks Contoller](https://github.com/KvrocksLabs/kvrocks_controller/tree/develop "Kvrocks Contoller repo")，从而更好地管理 Kvrocks 集群，该项目仍在开发中，也欢迎感兴趣的同学参与。
+Kvrocks 社区计划为 Kvrocks Cluster 提供一个管控服务 [Kvrocks Controller](https://github.com/KvrocksLabs/kvrocks_controller/tree/develop "Kvrocks Controller repo")，从而更好地管理 Kvrocks 集群，该项目仍在开发中，也欢迎感兴趣的同学参与。
