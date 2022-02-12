@@ -14,6 +14,7 @@
 * Operations
   * [How to backup](https://github.com/KvrocksLabs/kvrocks/wiki/How-to-backup)
 * [Cluster](https://github.com/KvrocksLabs/kvrocks/wiki/Cluster)
+  * [Kvrocks Cluster Introduction](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-Cluster-Introduction)
 * Performance & Troubleshooting
   * [How we use RocksDB in Kvrocks](https://github.com/KvrocksLabs/kvrocks/wiki/How-we-use-RocksDB-in-Kvrocks)
 * FAQ
