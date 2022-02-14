@@ -10,6 +10,9 @@ Redis cluster introduction: https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-
 Some main related issues or PRs:
 
 https://github.com/KvrocksLabs/kvrocks/issues/219
+
 https://github.com/KvrocksLabs/kvrocks/pull/302
+
 https://github.com/KvrocksLabs/kvrocks/issues/412
+
 https://github.com/KvrocksLabs/kvrocks/pull/430
