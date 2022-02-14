@@ -7,7 +7,7 @@
 
 ## 2 方案简介
 
-在 Kvrocks 的 Cluster 方案中，每个 Server 节点可以像 Redis 节点一样提供集群拓扑结构，让 Redis Cluster 的客户端和 SDK 可以直接工作在 Kvrocks 集群上；每个节点集群拓扑结构的管理并不是由节点本身完成的，而是由外部的管控组件进行设置的，同时还避免了基于 Gossip 协议构建集群的复杂度（Redis 社区经过多年的努力才让基于 Gossip 协议的 Cluster 方案比较完善）。
+在 Kvrocks 的 Cluster 方案中，每个 Server 节点可以像 Redis Cluster 节点一样提供集群拓扑结构，让 Redis Cluster 的客户端和 SDK 可以直接工作在 Kvrocks 集群上；每个节点集群拓扑结构的管理并不是由节点本身完成的，而是由外部的管控组件进行设置的，同时还避免了基于 Gossip 协议构建集群的复杂度（Redis 社区经过多年的努力才让基于 Gossip 协议的 Cluster 方案比较完善）。
 
 ![Kvrocks cluster](https://user-images.githubusercontent.com/18362176/149512801-fa2fc104-25a2-45d7-bb27-070a6d3c4c1c.png)
 
