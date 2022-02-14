@@ -13,9 +13,10 @@ In Kvrocks cluster design, we want to integrate advantages between those solutio
 
 Each Kvrocks node can act as Redis node which can offer the cluster topo directly, and the Redis cluster client can also work on the Kvrocks cluster without any modifications. The topo was managed by the other control panel component which can avoid the complexity of the Gossip protocol(Redis community takes many years to complete the Gossip on cluster solution).
 
-![Kvrocks cluster](https://user-images.githubusercontent.com/18362176/149512801-fa2fc104-25a2-45d7-bb27-070a6d3c4c1c.png)
+![cluster](https://user-images.githubusercontent.com/18362176/153791709-3a50210e-40b5-4604-ade4-29a8de0559c6.png)
 
-### Topo Management
+
+### Topology Management
 
 Kvrocks uses the [Clusterx SetNodes](https://github.com/KvrocksLabs/kvrocks/pull/302) command to set up the cluster topo, be careful that we should apply the entire topo information to all nodes since nodes didn't communicate with each other. The command is like below:
 
