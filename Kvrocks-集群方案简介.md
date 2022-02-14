@@ -113,6 +113,6 @@ CLUSTERX SETSLOT `$slot` NODE `$node_id` `$new_version`
 
 ## 3 总结
 
-Kvrocks 实现了一种兼容 Redis Cluster 客户端的中心化集群管理方案，既能让  Redis Cluster 客户端可以直接访问集群节点从而避免额外的代理开销，又能通过中心化的方式让集群管理更简单更轻量。Kvrocks Cluster 的集群拓扑管理、集群访问、在线扩缩容等基本功能已完成，我们也会持续对 Redis Cluster 的拓扑变更、可观测性和可运维性等方面进行优化，为大家提供更好的 Kvrocks 集群方案。
+Kvrocks 实现了一种兼容 Redis Cluster 客户端的中心化集群管理方案，既能让  Redis Cluster 客户端可以直接访问集群节点从而避免额外的代理开销，又能通过中心化的方式让集群管理更简单更轻量。Kvrocks Cluster 的集群拓扑管理、集群访问、在线扩缩容等基本功能已完成，我们也会持续对 Kvrocks Cluster 的拓扑变更、可观测性和可运维性等方面进行优化，为大家提供更好的 Kvrocks 集群方案。
 
 Kvrocks 社区计划为 Kvrocks Cluster 提供一个管控服务 [Kvrocks Controller](https://github.com/KvrocksLabs/kvrocks_controller/tree/develop "Kvrocks Controller repo")，从而更好地管理 Kvrocks 集群，该项目仍在开发中，也欢迎感兴趣的同学参与。
