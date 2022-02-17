@@ -35,10 +35,8 @@ CLUSTERX SETNODES `$ALL_NODES_INFO` `$VERSION` `FORCE`
 **示例：**
 
 ```
-CLUSTERX SETNODES
-  "67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 127.0.0.1 30002 master - 5461-10922 16380 16383\n
-    07c37dfeb235213a872192d90877d0cd55635b91 127.0.0.1 30004 slave 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1"
-  1
+CLUSTERX SETNODES "67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 127.0.0.1 30002 master - 5461-10922 16380 16383
+    07c37dfeb235213a872192d90877d0cd55635b91 127.0.0.1 30004 slave 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1" 1
 ```
 
 > 该命令设置的集群拓扑中包含了两个节点，其中 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 节点为主库，ip:port 为 127.0.0.1:30002，负责的 slot 为 5461-10922 以及 16380 和 16383。07c37dfeb235213a872192d90877d0cd55635b91 是从库，主库id为 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1，即第一个节点。拓扑结构 version 为 1，且不强制更新拓扑(没有 force flag)。
