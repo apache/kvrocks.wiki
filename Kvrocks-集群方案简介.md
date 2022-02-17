@@ -46,7 +46,7 @@ Kvrocks 执行 CLUSTERX SETNODES 命令设置拓扑结构，尽管可以通过�
 **命令格式**
 
 CLUSTERX SETNODEID $NODE_ID
-`$NODE_ID`: 为40字节的字符串，每一个节点的 node id，在一个集群中需具备唯一性。
+`$NODE_ID`: 为40字节的字符串，每一个节点的 node id，在一个集群中需具有唯一性。
 
 ### 2.2 管控节点
 
@@ -55,8 +55,6 @@ Kvrocks 集群拓扑结构的设置通过简单的几个命令即可完成配置
 Kvrocks 还提供了 CLUSTERX VERSION 命令，查看当前节点集群拓扑结构的版本号，用于对集群拓扑的正确性检查，如果管控节点发现集群拓扑的 version 较小或者 version 出错，管控节点应更新该节点保存的集群拓扑。
 
 一个完善的 Kvrocks 集群方案，需要依赖管控节点提供集群节点的元数据管理，故障检测和故障切换等功能，Kvrocks 团队的同学正在开发一款 Kvrocks 的管控服务 Controller，方便大家进行集群的管理和运维。
-
-_*注: Contoller 进展不及预期，大家见谅，也欢迎感兴趣的同学共建_
 
 ### 2.3 客户端访问
 
