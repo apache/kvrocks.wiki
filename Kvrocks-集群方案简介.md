@@ -26,6 +26,8 @@ CLUSTERX SETNODES `$ALL_NODES_INFO` `$VERSION` `FORCE`
     - `$master_node_id`:  如果节点的角色是从库，则该值为主库的 node id，若为主库，则该值为 `-`
     - `$slot_range`: 该节点负责的 slot，支持范围和单个值，比如 0-100 200 205 这种格式，表明该节点负责0-100 以及第 200 和 205 的 slot。
 
+   _注意：每一行表示一个节点的信息，多个节点需要多行，通过`\n`(换行符) 分割多个节点信息_
+
 - `$VERSION`: 新拓扑结构的版本号，为了避免拓扑被无序的错误修改，只有当新的拓扑结构版本号大于当前拓扑结构的版本号时才能更新集群拓扑结构。
 
 - `FORCE`: 强制更新，默认不设置，即验证版本号，不强行更新。添加 force flag 用于在集群拓扑结构管理混乱或出错时，强行设置集群拓扑结构。命令中带有 force flag 时 Kvrocks 不会进行 VERSION 校验，直接更新拓扑结构。
@@ -33,8 +35,9 @@ CLUSTERX SETNODES `$ALL_NODES_INFO` `$VERSION` `FORCE`
 **示例：**
 
 ```
+
 CLUSTERX SETNODES
-  "67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 127.0.0.1 30002 master - 5461-10922 16380 16383
+  "67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1 127.0.0.1 30002 master - 5461-10922 16380 16383\n
     07c37dfeb235213a872192d90877d0cd55635b91 127.0.0.1 30004 slave 67ed2db8d677e59ec4a4cefb06858cf2a1a89fa1"
   1
 ```
