@@ -32,6 +32,8 @@
 * [Kvrocks 集群方案简介](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E9%9B%86%E7%BE%A4%E6%96%B9%E6%A1%88%E7%AE%80%E4%BB%8B)
 
 ## 文章
+* [Kvrocks 设计与实现](https://github.com/KvrocksLabs/kvrocks/wiki/Kvrocks-%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%AE%9E%E7%8E%B0)
+* [2021 年 Kvrocks 工作总结](https://github.com/KvrocksLabs/kvrocks/wiki/2021-%E5%B9%B4-Kvrocks-%E5%B7%A5%E4%BD%9C%E6%80%BB%E7%BB%93)
 * [Kvrocks 在 RocksDB 上的优化实践](https://mp.weixin.qq.com/s/4OEw1LoGVUpN_QJPevkGkg)
 * [节约 60%-80% 成本，携程 kvrocks (Redis On SSD) 实践](https://zhuanlan.zhihu.com/p/148382814)
 * [Kvrocks: 一款开源的企业级磁盘KV存储服务](https://mp.weixin.qq.com/s/6wKydNtcAHNqTV0vdRojhQ)
