@@ -2,6 +2,7 @@
 
 | Command     | Supported OR Not | Desc                 |
 | ----------- | ---------------- | -------------------- |
+| append      | √                |                      |
 | get         | √                |                      |
 | getrange    | √                |                      |
 | getset      | √                |                      |
@@ -212,6 +213,10 @@
 | flushdb      | √                |      |
 | flushall     | √                |      |
 | command      | √                |      |
+| clinet       | √                |      |
+| quit         | √                |      |
+| slowlog      | √                |      |
+| perflog      | √                |      |
 
 **NOTE : The db size was updated async after execute `dbsize scan` command**
 
