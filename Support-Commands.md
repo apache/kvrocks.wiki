@@ -20,6 +20,7 @@
 | setnx       | √                |                      |
 | setrange    | √                |                      |
 | strlen      | √                |                      |
+| unlink      | √                |                      |
 | cas         | √                | see https://github.com/KvrocksLabs/kvrocks/pull/415           |
 | cad         | √                | see https://github.com/KvrocksLabs/kvrocks/pull/415           |
 
