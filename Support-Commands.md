@@ -3,6 +3,8 @@
 | Command     | Supported OR Not | Desc                 |
 | ----------- | ---------------- | -------------------- |
 | append      | √                |                      |
+| decr        | √                |                      |
+| decrby      | √                |                      |
 | get         | √                |                      |
 | getrange    | √                |                      |
 | getset      | √                |                      |
@@ -107,6 +109,7 @@
 | zremrangebylex   | √                |             |
 | zremrangebyrank  | √                |             |
 | zremrangebyscore | √                |             |
+| zrevrank         | √                |             |
 | zrevrange        | √                |             |
 | zrevrangebylex   | √                |             |
 | zrevrangebyscore | √                |             |
