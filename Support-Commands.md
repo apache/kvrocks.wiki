@@ -65,8 +65,7 @@
 | rpoplpush  | √                |                                                              |
 | rpush      | √                |                                                              |
 | rpushx     | √                |                                                              |
-
-
+| lmove      | √                |                                                              |
 
 ## Set Commands
 
