@@ -216,7 +216,7 @@
 | flushdb      | √                |      |
 | flushall     | √                |      |
 | command      | √                |      |
-| clinet       | √                |      |
+| client       | √                |      |
 | quit         | √                |      |
 | slowlog      | √                |      |
 | perflog      | √                |      |
