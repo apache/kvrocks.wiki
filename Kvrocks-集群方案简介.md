@@ -97,7 +97,7 @@ CLUSTERX MIGRATE `$slot` `$dst_nodeid`
 
 该命令会先迁移该 slot 的全量数据，再迁移增量数据，从而保证数据的正确性。对于 slot 数据迁移的设计和实现的详细内容，我们后续会有专门的文章进行介绍。
 
-当 slot 数据迁移完成后，数据迁移的源节点会回复 `MOVED` 错误告知 SDK 需要重定向到目标节点。为了保证拓扑结构的正确性，Kvrocks 不会直接更改拓扑结构，需要管控节通过 [CLUSTER SETSLOT](https://github.com/KvrocksLabs/kvrocks/pull/463 "CLUSTER SETSLOT command") 命令更改，当然也需要对集群中所有节点执行该命令。
+当 slot 数据迁移完成后，数据迁移的源节点会回复 `MOVED` 错误告知 SDK 需要重定向到目标节点。为了保证拓扑结构的正确性，Kvrocks 不会直接更改拓扑结构，也不会清理数据，需要管控节通过 [CLUSTER SETSLOT](https://github.com/KvrocksLabs/kvrocks/pull/463 "CLUSTER SETSLOT command") 命令更改，当然也需要对集群中所有节点执行该命令。
 
 **命令格式**
 
