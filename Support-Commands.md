@@ -147,7 +147,7 @@
 | bitcount | √                |      |
 | bitpos   | √                |      |
 | bitfield | X                |      |
-| bitop    | X                |      |
+| bitop    | √                |      |
 
 **NOTE : String and Bitmap is different type in kvrocks, so you can't do bit with string, vice versa.**
 
