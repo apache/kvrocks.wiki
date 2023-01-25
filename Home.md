@@ -1,3 +1,5 @@
+**WARNING: This wiki is outdated and no longer maintained, please visit [our website](kvrocks.apache.org) for latest documentation.**
+
 Welcome to the kvrocks wiki!
 
 # User Documentation
