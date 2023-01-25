@@ -1,3 +1,5 @@
+**WARNING: This wiki is outdated and no longer maintained, please visit [our website](https://kvrocks.apache.org) for latest documentation.**
+
 Redis was widely used in many companies for the sake of rich data structures, low latency, and high performance.
 However, every coin has two sides, Redis data was stored in memory which the cost of memory was relatively expensive
 to the disk, as well as the capacity was limited. So we build the Kvrocks which was compatible with Redis Protocol but the
