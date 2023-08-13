@@ -17,7 +17,7 @@
   * [Failed To Build From Source](https://github.com/KvrocksLabs/kvrocks/wiki/Failed-To-Build-From-Source)
 
 ## Blog
-* [How to implement bitmap on rocksdb](https://kvrocks.medium.com/how-to-implement-the-bitmap-on-rocksdb-e84435f72195)
+* [How to implement bitmap on rocksdb](https://kvrocks.apache.org/blog/how-to-implement-bitmap-on-rocksdb)
 * [Kvrocks: An Open-Source Distributed Disk Key-Value Storage With Redis Protocol](https://kvrocks.medium.com/distributed-disk-key-value-storage-kvrocks-7bc5101c8585)
 
 ## 中文文档
