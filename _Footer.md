@@ -1,1 +1,0 @@
-Copyright kvrocks contributors, all rights reserved.
